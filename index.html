@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lost & Found Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Lost & Found Portal</h1>
+        <input type="text" id="searchInput" placeholder="Search items...">
+    </header>
+
+    <section class="buttons">
+        <button onclick="filterItems('lost')">Recently Lost</button>
+        <button onclick="filterItems('found')">Recently Found</button>
+        <button onclick="filterItems('all')">Show All</button>
+    </section>
+
+    <section id="itemsContainer"></section>
+
+    <script src="script.js"></script>
+</body>
+</html>
